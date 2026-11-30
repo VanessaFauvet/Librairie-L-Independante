@@ -2,47 +2,48 @@
 
 ![image](https://github.com/user-attachments/assets/b721056c-5706-447a-8988-aa5cf0ea1c06)
 
-**Exercice 2 : Créer un site vitrine en 5 pages** (Devoir réalisé dans le cadre de la formation webmaster - ESECAD)
+## Présentation du projet
 
-## Objectif
+Projet réalisé dans le cadre de la formation Webmaster à l'ESECAD.
 
-Réalisation en html-css du site vitrine de la librairie « L’indépendante » composé des 5 pages suivantes :
-- une page d'accueil
-- une page présentation
-- une page d'informations pratiques
-- une page coups de coeur
-- une page évènement
+L'objectif était de créer et d'intégrer un site vitrine de cinq pages pour la librairie L'Indépendante, à partir de maquettes graphiques et d'un cahier des charges technique.
 
-## Consignes
+Ce projet repose sur la création d'une structure de navigation commune et d'une identité visuelle cohérente sur l'ensemble des pages.
 
-1 - Chaque page comporte un logo, un menu dans une liste ul>li, un bandeau sous le menu et un pied de page comportant l’adresse de la librairie. Vous trouverez dans le dossier exercice-02 les copies d’écran des 5 pages à réaliser.
+## Fonctionnalités développées
 
-![image](https://github.com/user-attachments/assets/41504f70-38e7-4faa-a02a-84704c433165)
+- Création d'un site vitrine de cinq pages.
+- Intégration d'une page d'accueil.
+- Création d'une page de présentation de la librairie.
+- Création d'une page d'informations pratiques.
+- Création d'une page consacrée aux coups de cœur.
+- Création d'une page consacrée aux événements.
+- Intégration d'un menu de navigation commun.
+- Intégration d'un logo et d'un bandeau graphique.
+- Création d'un pied de page commun.
+- Harmonisation graphique de l'ensemble des pages.
+- Respect de la charte graphique fournie.
 
-![image](https://github.com/user-attachments/assets/ca1856fb-84fc-476c-8df7-b4f8fc5db1b9)
+## Technologies et outils utilisés
 
-![image](https://github.com/user-attachments/assets/a602786b-8121-4418-a234-ab4f0b920f5a)
+- HTML5
+- CSS3
+- Git et GitHub
 
-![image](https://github.com/user-attachments/assets/4e6fe0a8-59f2-4a11-9dce-86ebb316d60a)
+## Compétences mobilisées
 
-![image](https://github.com/user-attachments/assets/35bedd58-7ce9-4043-9068-fc44eb710f5d)
+- Création de sites vitrines multipages.
+- Intégration web à partir de maquettes graphiques.
+- Structuration du contenu HTML.
+- Organisation de la navigation.
+- Gestion des liens entre les pages.
+- Mise en page et stylisation CSS.
+- Respect d'un cahier des charges.
+- Organisation des ressources du projet.
+- Versionnement du code source.
 
-2 - Couleurs
+## Installation
 
-![image](https://github.com/user-attachments/assets/5fcacef7-e270-4cf7-a63d-9ad9bfad534a)
-
-3 - tailles
-
-![image](https://github.com/user-attachments/assets/c294ddb7-19b5-40f0-b714-595591d7642d)
-
-![image](https://github.com/user-attachments/assets/06894b0a-8466-46e8-87b7-28af9ba6774c)
-
-4 - Polices
-
-Famille de police : arial, verdana, sans-serif
-
-![image](https://github.com/user-attachments/assets/83b958aa-20d5-4b57-ac0d-eecb917f98da)
-
-## Réalisation
-
-[Le site "Librairie L'Indépendante" final en ligne](https://vanessafauvet.github.io/Librairie-L-Independante/)
+1. Cloner ou télécharger ce dépôt.
+2. Ouvrir le fichier `index.html` dans un navigateur web.
+3. Naviguer entre les différentes pages depuis le menu.
